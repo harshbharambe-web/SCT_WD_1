@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: Arial, sans-serif;
+    color: whitesmoke;
+}
+
+
+
+
+
+.navbar {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    background: transparent;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    transition: 0.3s;
+}
+
+.navbar.scrolled {
+    background: #222;
+    color: black;
+}
+
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: white;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+.menu li a:hover {
+    background: #ff4d4d;
+    color: #fff;
+    border-radius: 4px;
+   
+}
+
+
+.section {
+    height: 100vh;
+    padding-top: 80px;
+    padding-left: 25px;
+}
+
+.home {
+    background: #333;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.section h2 {
+    margin-bottom: 10px;
+}
+
+.email-link {
+    color: rgb(7, 76, 105);
+    text-decoration: none;
+}
+
+.email-link:hover {
+    color: blue;
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .menu {
+        font-size: 14px;
+        gap: 10px;
+    }
+
+
+}
+
+#services {
+background: #2A7B9B;
+background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+color: black}
+
+#about{
+
+background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+
+}
+
+#contact{
+
+
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+}
+
+#home{
+
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+}
