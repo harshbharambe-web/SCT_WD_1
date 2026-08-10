@@ -7,14 +7,3 @@ This project showcases a minimal landing page template that you can use as a sta
 
 ---
 
-## 📁 Features
-
-- ✅ Semantic HTML structure
-- ✅ Modern CSS for layout and styling
-- ✅ JavaScript for interactivity (e.g., smooth scroll / simple form validation)
-- ✅ Easy to customize and extend
-
----
-
-## 📦 Project Structure
-
